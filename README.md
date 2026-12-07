@@ -12,6 +12,7 @@ LudoApp is an Android-based board game inspired by the traditional Ludo game. It
 - Simple and user-friendly interface
 - Interactive gameplay
 - Android application support
+- Multiplayer support
 
 ## 🛠️ Technologies Used
 
